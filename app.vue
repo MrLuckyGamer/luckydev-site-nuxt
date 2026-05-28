@@ -104,7 +104,7 @@
             <div class="section-divider mx-auto"></div>
             <p class="text-slate-400 mb-6">Languages, frameworks, and tools I use across web, scripting, and game development.</p>
             <img
-              src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrLuckyGamer&layout=compact&langs_count=10&theme=dark&text_color=ffffff&title_color=ffffff&hide_border=true"
+              src="https://github-stats-extended.vercel.app/api/top-langs/?username=MrLuckyGamer&layout=compact&langs_count=10&theme=dark&text_color=ffffff&title_color=ffffff&hide_border=true"
               alt="Most Used Languages"
               class="stats-img mx-auto"
             />
