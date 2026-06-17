@@ -348,6 +348,7 @@ const projects = [
   { name: 'Star Wars Inquisitorius', category: 'HTML · CSS · JavaScript', href: 'https://inq.luckydev.xyz', img: '/images/inq_emblem.jpg' },
   { name: 'QR Code Generator', category: 'HTML · CSS · JavaScript', href: 'https://qrgen.luckydev.xyz', img: '/images/qrcode.png' },
   { name: 'Sovereign Roleplay', category: 'HTML · CSS', href: 'https://svn.gg', img: '/images/svn.jpg' },
+  { name: 'Sovereign Roleplay Stats', category: 'HTML · CSS · PHP · Docker · JavaScript · MySQL', href: 'https://stats.svn.gg', img: '/images/svnstats.jpg' },
   { name: 'Lucky Developments Old Site', category: 'HTML · CSS · PHP · JavaScript', href: 'https://old.luckydev.xyz', img: '/images/luckydevold.jpg' },
   { name: 'rp_anaxes_svn', category: 'Hammer · Source Map · Garry\'s Mod', href: 'https://steamcommunity.com/sharedfiles/filedetails/?id=3707166437', img: '/images/svn_anaxes.jpg' },
   { name: 'rp_batuu_svn', category: 'Hammer · Source Map · Garry\'s Mod', href: 'https://steamcommunity.com/sharedfiles/filedetails/?id=3707137640', img: '/images/svn_batuu.jpg' },
