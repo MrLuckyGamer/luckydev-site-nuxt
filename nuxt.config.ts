@@ -8,7 +8,7 @@ export default defineNuxtConfig({
     head: {
       title: 'Lucky Developments',
       meta: [
-        { name: 'description', content: 'Lucky Developments is a solo Australian developer specialising in Lua/GLua, Discord bots, and full-stack web development., hire for affordable code solutions, and connect with a passionate dev community.' },
+        { name: 'description', content: 'Lucky Developments is a solo Australian developer specialising in Lua/GLua, Discord bots, and full-stack web development. Hire for affordable code solutions, and connect with a passionate dev community.' },
         { name: 'keywords', content: 'Lucky Developments, Lua developer, GLua developer, Discord bot developer, web developer Australia, PHP developer, Python developer, JavaScript developer, FiveM scripts, Garry\'s Mod scripts, freelance developer' },
         { name: 'author', content: 'Lucky Developments' },
         { name: 'robots', content: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1' },
@@ -37,9 +37,11 @@ export default defineNuxtConfig({
       ],
       link: [
         { rel: 'canonical', href: 'https://luckydev.xyz/' },
-        { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
-        { rel: 'shortcut icon', href: '/favicon.ico', type: 'image/x-icon' },
-        { rel: 'apple-touch-icon', href: 'https://luckydev.xyz/images/icon.png' },
+        { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico', sizes: '32x32' },
+        { rel: 'icon', type: 'image/png', sizes: '16x16', href: '/favicon-16x16.png' },
+        { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/favicon-32x32.png' },
+        { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' },
+        { rel: 'manifest', href: '/site.webmanifest' },
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
         { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700&family=Sora:wght@300;400;600;700;800&display=swap' },

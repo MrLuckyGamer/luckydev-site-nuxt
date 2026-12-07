@@ -8,7 +8,7 @@
       <UHeader :ui="{ root: 'bg-black/80 backdrop-blur-md border-b border-slate-800/60 fixed top-0 left-0 right-0 z-50' }">
         <template #left>
           <a href="/" class="flex items-center gap-2">
-            <img src="/images/icon.png" alt="Lucky Developments" class="w-8 h-8 object-contain" />
+            <img src="/images/icon-64.png" srcset="/images/icon-64.png 2x, /images/icon-96.png 3x" width="32" height="32" alt="Lucky Developments" class="w-8 h-8 object-contain" />
             <span class="font-mono text-sm font-semibold text-blue-400 tracking-widest uppercase hidden sm:block">Lucky Developments</span>
           </a>
         </template>
@@ -26,7 +26,7 @@
       <!-- Hero -->
       <section class="hero-section pt-20">
         <div class="container mx-auto px-4 flex flex-col items-center text-center gap-6">
-          <img src="/images/logo.png" alt="Lucky Developments Logo" class="hero-logo" />
+          <img src="/images/logo.png" srcset="/images/logo.png 800w, /images/logo@2x.png 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="280" alt="Lucky Developments Logo" class="hero-logo" />
           <div>
             <p class="hero-subtitle mb-3">Solo Developer · Australia</p>
             <h1 class="hero-title mb-4">Lucky Developments</h1>

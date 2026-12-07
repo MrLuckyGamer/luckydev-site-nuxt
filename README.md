@@ -33,7 +33,8 @@ luckydev/
 │   └── css/
 │       └── main.css        # Global styles, custom CSS variables
 ├── public/
-│   ├── favicon.ico
+│   ├── favicon.ico         # Plus favicon-*.png, apple-touch-icon.png,
+│   ├── site.webmanifest    #   android-chrome-*.png for browsers/devices
 │   └── images/             # Static images and avatars
 ├── app.vue                 # Main single-page app component
 ├── app.config.ts           # Nuxt UI theme config (colours, variants)
