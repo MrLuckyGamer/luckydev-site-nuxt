@@ -5,7 +5,16 @@
 
     <div class="site-content">
       <!-- Navigation -->
-      <UHeader :ui="{ root: 'bg-black/80 backdrop-blur-md border-b border-slate-800/60 fixed top-0 left-0 right-0 z-50' }">
+      <UHeader
+        v-model:open="menuOpen"
+        :ui="{
+          root: 'bg-black/80 backdrop-blur-md border-b border-slate-800/60 fixed top-0 left-0 right-0 z-50',
+          toggle: 'text-slate-300 hover:text-blue-400 hover:bg-blue-500/10 active:bg-blue-500/10',
+          content: 'bg-[#0a0a0f] text-slate-300',
+          header: 'bg-black border-b border-slate-800/60',
+          body: 'bg-[#0a0a0f]'
+        }"
+      >
         <template #left>
           <a href="/" class="flex items-center gap-2">
             <img src="/images/icon-64.png" srcset="/images/icon-64.png 2x, /images/icon-96.png 3x" width="32" height="32" alt="Lucky Developments" class="w-8 h-8 object-contain" />
@@ -13,12 +22,19 @@
           </a>
         </template>
         <template #right>
-          <nav class="flex items-center gap-1">
-            <a href="#about" class="nav-link-custom">About</a>
-            <a href="#tools" class="nav-link-custom">Skills</a>
-            <a href="#services" class="nav-link-custom">Services</a>
-            <a href="#projects" class="nav-link-custom">Projects</a>
-            <a href="#contact" class="nav-link-custom">Contact</a>
+          <nav class="hidden lg:flex items-center gap-1">
+            <a v-for="link in navLinks" :key="link.href" :href="link.href" class="nav-link-custom">{{ link.label }}</a>
+          </nav>
+        </template>
+        <template #body>
+          <nav class="flex flex-col gap-1">
+            <a
+              v-for="link in navLinks"
+              :key="link.href"
+              :href="link.href"
+              class="nav-link-custom nav-link-mobile"
+              @click="menuOpen = false"
+            >{{ link.label }}</a>
           </nav>
         </template>
       </UHeader>
@@ -277,6 +293,15 @@
 </template>
 
 <script setup lang="ts">
+const menuOpen = ref(false)
+const navLinks = [
+  { label: 'About', href: '#about' },
+  { label: 'Skills', href: '#tools' },
+  { label: 'Services', href: '#services' },
+  { label: 'Projects', href: '#projects' },
+  { label: 'Contact', href: '#contact' },
+]
+
 const form = ref({ name: '', email: '', message: '' })
 const submitted = ref(false)
 

@@ -251,6 +251,15 @@ body {
   background: rgba(59, 130, 246, 0.08);
 }
 
+/* Mobile menu links: full width, bigger tap targets */
+.nav-link-mobile {
+  display: block;
+  font-size: 0.95rem;
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid rgba(51, 65, 85, 0.4);
+  border-radius: 0;
+}
+
 /* Discord tag */
 .discord-tag {
   font-family: var(--font-mono);
