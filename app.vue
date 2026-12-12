@@ -365,6 +365,7 @@ const services = [
 const projects = [
   { name: 'PropHunt: Enhanced Website', category: 'HTML · PHP · CSS · JavaScript', href: 'https://prophuntenhanced.xyz/', img: '/images/pheweb.jpg' },
   { name: 'PropHunt: Enhanced Gamemode', category: "Garry's Mod · LUA/GLUA", href: 'https://steamcommunity.com/sharedfiles/filedetails/?id=1758906555', img: '/images/ph.jpg' },
+  { name: 'PropHunt: Enhanced for s&box', category: 's&box · C# · Razor', href: 'https://sbox.game/luckydev/prophunt_enhanced', img: '/images/phsbox.jpg' },
   { name: 'RanchRP Forums Modifications', category: 'MyBB · HTML · PHP · CSS', href: 'https://web.archive.org/web/20201001121119/https://www.ranchrp.net/', img: '/images/ranch.jpg' },
   { name: 'Old MINT Auto Styling Website', category: 'HTML · PHP · CSS', href: 'https://web.archive.org/web/20260331044004/https://mint-as.com.au/', img: '/images/mint.jpg' },
   { name: 'MINT Auto Styling Website', category: 'HTML · PHP · CSS · JavaScript', href: 'https://mint-as.com.au/', img: '/images/mint-new.jpg' },
